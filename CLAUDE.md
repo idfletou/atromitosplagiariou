@@ -169,8 +169,12 @@ while the others still update. Youth tables append a tiebreak marker to team nam
   - This is also why matchday numbers are always correct — each fixture carries
     its own `matchday`, never guessed from a page header.
 - `scripts/scrape-cup.mjs` → `src/data/cup.json` (our cup run). Match ordering is
-  keyed off `game_number` (falls back to date) — **never** the phase title, so
-  renamed rounds ("Ημιτελικά", "Τελικός") just work.
+  keyed off the **phase number** parsed from the title ("3η φάση" → 3), newest
+  round first — epsm's cup `game_number` is NOT monotonic across rounds (a later
+  round can carry a lower number), so it's only a last-resort tiebreaker. Named
+  late rounds ("Ημιτελικά", "Τελικός") have no number and sort after the numbered
+  ones, by date. `cup.asp` still uses the old markup (it wasn't part of epsm's
+  Nov 2026 stats redesign).
 - All use **cheerio** (devDependency) and are **fail-safe**: if a fetch fails or a
   page parses to too little, the script exits **without writing**, keeping the
   last-good JSON. Standings also verifies `W+D+L == games played` (catches a

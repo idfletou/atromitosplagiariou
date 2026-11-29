@@ -61,9 +61,10 @@ $(".cup-phase").each((_, phaseEl) => {
       if (!home || !away) return;
       if (!isOurs(home) && !isOurs(away)) return;
 
-      // Stable, title-independent ordering key: each match links to
-      // game.asp?game_number=NNNN and that number grows with every new round,
-      // so we never need to interpret the phase's name ("1η φάση", "Ημιτελικά", …).
+      // Each match links to game.asp?game_number=NNNN. Kept as a last-resort
+      // tiebreaker only — epsm's cup game numbers are NOT monotonic across rounds
+      // (a later round can carry a lower number), so ordering is driven by the
+      // round/phase instead (see the sort below).
       const infoHref = $(m).find(".cup-match-info").attr("href") || "";
       const gnMatch = infoHref.match(/game_number=(\d+)/);
       const gameNumber = gnMatch ? parseInt(gnMatch[1], 10) : null;
@@ -114,16 +115,21 @@ const dateKey = (m) => {
   return d ? Number(d[3] + d[2] + d[1]) : null;
 };
 
-// Newest round first. Primary key: game_number (always present & monotonic).
-// Fallback: match date. Last resort: keep the page's order. None of this ever
-// looks at the phase name.
+// Newest round first. Primary key: the phase number parsed from the title
+// ("3η φάση" → 3). epsm's game_number is NOT monotonic across cup rounds (a later
+// round can carry a lower number), so it can't order the rounds. Named late
+// rounds (Ημιτελικά, Τελικός) carry no number and sort after the numbered ones,
+// ordered among themselves by date. Date, then game_number, break any ties.
+const roundKey = (m) => {
+  const n = (m.phase.match(/(\d+)/) || [])[1];
+  return n ? Number(n) : 1000; // named rounds are the latest stages of the cup
+};
 ourMatches.sort((a, b) => {
-  if (a.gameNumber != null && b.gameNumber != null && a.gameNumber !== b.gameNumber) {
-    return b.gameNumber - a.gameNumber;
-  }
+  const ra = roundKey(a), rb = roundKey(b);
+  if (ra !== rb) return rb - ra;
   const da = dateKey(a), db = dateKey(b);
   if (da != null && db != null && da !== db) return db - da;
-  return 0;
+  return (b.gameNumber ?? 0) - (a.gameNumber ?? 0);
 });
 
 if (total < MIN_MATCHES) {
