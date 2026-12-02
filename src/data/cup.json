@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T18:01:12.761Z",
+  "updatedAt": "2026-12-02T03:01:53.433Z",
   "competition": "Κύπελλο «ΑΝΝΑ-ΜΑΡΙΑ ΠΑΝΤΑΖΩΝΗ»",
   "source": "https://www.epsm.gr/cup.asp",
   "matches": [
     {
       "phase": "4η φάση",
-      "gameNumber": 9067,
+      "gameNumber": 9088,
       "home": "ΑΝΑΓΕΝΝΗΣΗ ΝΕΩΝ ΕΠΙΒΑΤΩΝ",
       "away": "ΑΤΡΟΜΗΤΟΣ ΠΛΑΓΙΑΡΙΟΥ",
       "homeScore": null,
@@ -13,7 +13,7 @@
       "played": false,
       "weAreHome": false,
       "result": null,
-      "venue": "ΝΕΩΝ ΕΠΙΒΑΤΩ Ν",
+      "venue": "ΝΕΩΝ ΕΠΙΒΑΤΩΝ",
       "date": "02.12.2026",
       "time": "14.30"
     },
@@ -62,7 +62,7 @@
   ],
   "next": {
     "phase": "4η φάση",
-    "gameNumber": 9067,
+    "gameNumber": 9088,
     "home": "ΑΝΑΓΕΝΝΗΣΗ ΝΕΩΝ ΕΠΙΒΑΤΩΝ",
     "away": "ΑΤΡΟΜΗΤΟΣ ΠΛΑΓΙΑΡΙΟΥ",
     "homeScore": null,
@@ -70,7 +70,7 @@
     "played": false,
     "weAreHome": false,
     "result": null,
-    "venue": "ΝΕΩΝ ΕΠΙΒΑΤΩ Ν",
+    "venue": "ΝΕΩΝ ΕΠΙΒΑΤΩΝ",
     "date": "02.12.2026",
     "time": "14.30"
   }
