@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T03:01:46.578Z",
+  "updatedAt": "2026-12-03T07:48:07.349Z",
   "competition": "Κ17 LEAGUE 1",
   "source": "https://www.epsm.gr/table.asp?diorganosi=%CE%9A17%20LEAGUE%201",
   "legend": [],
@@ -216,6 +216,20 @@
     },
     {
       "position": 16,
+      "team": "ΑΜΣ ΝΙΚΟΠΟΛΗ",
+      "isOurTeam": false,
+      "points": 12,
+      "played": 7,
+      "won": 4,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 12,
+      "ga": 10,
+      "gd": 2,
+      "markerColor": null
+    },
+    {
+      "position": 17,
       "team": "ΑΝΑΓΕΝΝΗΣΗ ΑΓ. ΙΩΑΝΝΗ",
       "isOurTeam": false,
       "points": 11,
@@ -229,7 +243,7 @@
       "markerColor": null
     },
     {
-      "position": 17,
+      "position": 18,
       "team": "ΠΑΝΟΡΑΜΑ",
       "isOurTeam": false,
       "points": 10,
@@ -240,20 +254,6 @@
       "gf": 24,
       "ga": 19,
       "gd": 5,
-      "markerColor": null
-    },
-    {
-      "position": 18,
-      "team": "ΑΣ ΣΕ.ΛΕ.ΣΤΕ.",
-      "isOurTeam": false,
-      "points": 10,
-      "played": 5,
-      "won": 3,
-      "drawn": 1,
-      "lost": 1,
-      "gf": 12,
-      "ga": 8,
-      "gd": 4,
       "markerColor": null
     },
     {
@@ -272,6 +272,20 @@
     },
     {
       "position": 20,
+      "team": "ΑΣ ΣΕ.ΛΕ.ΣΤΕ.",
+      "isOurTeam": false,
+      "points": 10,
+      "played": 6,
+      "won": 3,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 13,
+      "ga": 10,
+      "gd": 3,
+      "markerColor": null
+    },
+    {
+      "position": 21,
       "team": "ΖΗΤΑ ΕΠΤΑ",
       "isOurTeam": false,
       "points": 10,
@@ -285,7 +299,7 @@
       "markerColor": null
     },
     {
-      "position": 21,
+      "position": 22,
       "team": "ΣΚΙΟΥΡΟΙ",
       "isOurTeam": false,
       "points": 10,
@@ -299,7 +313,7 @@
       "markerColor": null
     },
     {
-      "position": 22,
+      "position": 23,
       "team": "ΠΟ ΜΑΛΑΚΟΠΗΣ ΠΥΛΑΙΑΣ",
       "isOurTeam": false,
       "points": 9,
@@ -313,7 +327,7 @@
       "markerColor": null
     },
     {
-      "position": 23,
+      "position": 24,
       "team": "ΑΠΟΛΛΩΝ ΚΑΛΑΜΑΡΙΑΣ",
       "isOurTeam": false,
       "points": 9,
@@ -324,20 +338,6 @@
       "gf": 14,
       "ga": 10,
       "gd": 4,
-      "markerColor": null
-    },
-    {
-      "position": 24,
-      "team": "ΑΜΣ ΝΙΚΟΠΟΛΗ",
-      "isOurTeam": false,
-      "points": 9,
-      "played": 6,
-      "won": 3,
-      "drawn": 0,
-      "lost": 3,
-      "gf": 10,
-      "ga": 9,
-      "gd": 1,
       "markerColor": null
     },
     {
