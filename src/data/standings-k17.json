@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:46:29.807Z",
+  "updatedAt": "2026-12-05T22:48:50.655Z",
   "competition": "Κ17 LEAGUE 1",
   "source": "https://www.epsm.gr/table.asp?diorganosi=%CE%9A17%20LEAGUE%201",
   "legend": [],
@@ -76,20 +76,34 @@
     },
     {
       "position": 6,
-      "team": "ΜΑΚΕΔΟΝΙΚΟΣ",
+      "team": "ΑΟ ΝΕΑΣ ΕΥΚΑΡΠΙΑΣ",
       "isOurTeam": false,
-      "points": 15,
-      "played": 5,
+      "points": 17,
+      "played": 7,
       "won": 5,
-      "drawn": 0,
+      "drawn": 2,
       "lost": 0,
-      "gf": 19,
-      "ga": 2,
-      "gd": 17,
+      "gf": 18,
+      "ga": 6,
+      "gd": 12,
       "markerColor": null
     },
     {
       "position": 7,
+      "team": "ΜΑΚΕΔΟΝΙΚΟΣ",
+      "isOurTeam": false,
+      "points": 15,
+      "played": 6,
+      "won": 5,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 20,
+      "ga": 4,
+      "gd": 16,
+      "markerColor": null
+    },
+    {
+      "position": 8,
       "team": "ΠΑΟΚ ΚΡΗΣΤΩΝΗΣ",
       "isOurTeam": false,
       "points": 15,
@@ -103,7 +117,7 @@
       "markerColor": null
     },
     {
-      "position": 8,
+      "position": 9,
       "team": "ΠΙΕΡΙΚΟΣ 1961",
       "isOurTeam": false,
       "points": 15,
@@ -117,7 +131,7 @@
       "markerColor": null
     },
     {
-      "position": 9,
+      "position": 10,
       "team": "ΠΟ ΞΗΡΟΚΡΗΝΗΣ",
       "isOurTeam": false,
       "points": 15,
@@ -131,7 +145,7 @@
       "markerColor": null
     },
     {
-      "position": 10,
+      "position": 11,
       "team": "ΑΚΡΙΤΕΣ ΣΥΚΕΩΝ",
       "isOurTeam": false,
       "points": 15,
@@ -142,20 +156,6 @@
       "gf": 18,
       "ga": 12,
       "gd": 6,
-      "markerColor": null
-    },
-    {
-      "position": 11,
-      "team": "ΑΟ ΝΕΑΣ ΕΥΚΑΡΠΙΑΣ",
-      "isOurTeam": false,
-      "points": 14,
-      "played": 6,
-      "won": 4,
-      "drawn": 2,
-      "lost": 0,
-      "gf": 16,
-      "ga": 5,
-      "gd": 11,
       "markerColor": null
     },
     {
@@ -356,6 +356,20 @@
     },
     {
       "position": 26,
+      "team": "ΑΤΡΟΜΗΤΟΣ ΠΛΑΓΙΑΡΙΟΥ",
+      "isOurTeam": true,
+      "points": 7,
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 14,
+      "ga": 21,
+      "gd": -7,
+      "markerColor": null
+    },
+    {
+      "position": 27,
       "team": "ΟΜΟΝΟΙΑ ΣΙΝΔΟΥ",
       "isOurTeam": false,
       "points": 6,
@@ -369,7 +383,7 @@
       "markerColor": null
     },
     {
-      "position": 27,
+      "position": 28,
       "team": "Μ.ΑΛΕΞ. ΜΕΛΙΣΣΟΧΩΡΙΟΥ",
       "isOurTeam": false,
       "points": 6,
@@ -383,7 +397,7 @@
       "markerColor": null
     },
     {
-      "position": 28,
+      "position": 29,
       "team": "ΠΑΟ ΚΟΥΦΑΛΙΩΝ",
       "isOurTeam": false,
       "points": 6,
@@ -394,20 +408,6 @@
       "gf": 7,
       "ga": 17,
       "gd": -10,
-      "markerColor": null
-    },
-    {
-      "position": 29,
-      "team": "ΑΤΡΟΜΗΤΟΣ ΠΛΑΓΙΑΡΙΟΥ",
-      "isOurTeam": true,
-      "points": 4,
-      "played": 5,
-      "won": 1,
-      "drawn": 1,
-      "lost": 3,
-      "gf": 8,
-      "ga": 19,
-      "gd": -11,
       "markerColor": null
     },
     {
@@ -443,13 +443,13 @@
       "team": "ΑΝΑΓΕΝΝΗΣΗ ΕΠΑΝΟΜΗΣ",
       "isOurTeam": false,
       "points": 3,
-      "played": 5,
+      "played": 6,
       "won": 1,
       "drawn": 0,
-      "lost": 4,
-      "gf": 8,
-      "ga": 27,
-      "gd": -19,
+      "lost": 5,
+      "gf": 10,
+      "ga": 33,
+      "gd": -23,
       "markerColor": null
     },
     {
