@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:27:54.223Z",
+  "updatedAt": "2026-12-13T21:56:12.575Z",
   "competition": "Α ΕΡΑΣΙΤΕΧΝΙΚΗ - 3ος ΟΜΙΛΟΣ",
   "source": "https://www.epsm.gr/table.asp?diorganosi=%CE%91%20%CE%95%CE%A1%CE%91%CE%A3%CE%99%CE%A4%CE%95%CE%A7%CE%9D%CE%99%CE%9A%CE%97%20-%203%CE%BF%CF%82%20%CE%9F%CE%9C%CE%99%CE%9B%CE%9F%CE%A3",
   "legend": [],
@@ -149,13 +149,13 @@
       "team": "ΠΟ ΜΑΛΑΚΟΠΗΣ ΠΥΛΑΙΑΣ",
       "isOurTeam": false,
       "points": 14,
-      "played": 11,
+      "played": 12,
       "won": 4,
       "drawn": 2,
-      "lost": 5,
-      "gf": 17,
-      "ga": 16,
-      "gd": 1,
+      "lost": 6,
+      "gf": 18,
+      "ga": 18,
+      "gd": 0,
       "markerColor": null
     },
     {
@@ -188,6 +188,20 @@
     },
     {
       "position": 14,
+      "team": "Α.Ο. ΚΑΡΔΙΑΣ",
+      "isOurTeam": false,
+      "points": 5,
+      "played": 11,
+      "won": 1,
+      "drawn": 2,
+      "lost": 8,
+      "gf": 13,
+      "ga": 33,
+      "gd": -20,
+      "markerColor": null
+    },
+    {
+      "position": 15,
       "team": "Μ.ΑΛΕΞΑΝΔΡΟΣ ΘΕΣΣΑΛΟΝΙΚΗΣ",
       "isOurTeam": false,
       "points": 3,
@@ -198,20 +212,6 @@
       "gf": 9,
       "ga": 32,
       "gd": -23,
-      "markerColor": null
-    },
-    {
-      "position": 15,
-      "team": "Α.Ο. ΚΑΡΔΙΑΣ",
-      "isOurTeam": false,
-      "points": 2,
-      "played": 10,
-      "won": 0,
-      "drawn": 2,
-      "lost": 8,
-      "gf": 11,
-      "ga": 32,
-      "gd": -21,
       "markerColor": null
     }
   ]
