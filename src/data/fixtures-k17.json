@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:27:55.950Z",
+  "updatedAt": "2026-12-14T06:44:03.316Z",
   "competition": "Κ17 LEAGUE 1",
   "sources": [
     "https://www.epsm.gr/table_team.asp?diorganosi=%CE%9A17%20LEAGUE%201&team=%CE%91%CE%A4%CE%A1%CE%9F%CE%9C%CE%97%CE%A4%CE%9F%CE%A3%20%CE%A0%CE%9B%CE%91%CE%93%CE%99%CE%91%CE%A1%CE%99%CE%9F%CE%A5"
@@ -389,20 +389,6 @@
     }
   ],
   "current": {
-    "matchday": 8,
-    "home": "ΑΤΡΟΜΗΤΟΣ ΠΛΑΓΙΑΡΙΟΥ",
-    "away": "ΖΗΤΑ ΕΠΤΑ",
-    "homeScore": 1,
-    "awayScore": 5,
-    "played": true,
-    "weAreHome": true,
-    "opponent": "ΖΗΤΑ ΕΠΤΑ",
-    "result": "L",
-    "date": "12.12.2026",
-    "time": "09.00",
-    "venue": "ΚΑΡΔΙΑΣ"
-  },
-  "next": {
     "matchday": 9,
     "home": "ΒΕΡΟΙΑ 1960",
     "away": "ΑΤΡΟΜΗΤΟΣ ΠΛΑΓΙΑΡΙΟΥ",
@@ -415,5 +401,19 @@
     "date": "19.12.2026",
     "time": "12.30",
     "venue": "ΑΝΩ ΗΛΙΟΥΠΟΛΗΣ"
+  },
+  "next": {
+    "matchday": 10,
+    "home": "ΑΕ ΡΕΤΖΙΚΙΟΥ",
+    "away": "ΑΤΡΟΜΗΤΟΣ ΠΛΑΓΙΑΡΙΟΥ",
+    "homeScore": null,
+    "awayScore": null,
+    "played": false,
+    "weAreHome": false,
+    "opponent": "ΑΕ ΡΕΤΖΙΚΙΟΥ",
+    "result": null,
+    "date": null,
+    "time": null,
+    "venue": null
   }
 }
