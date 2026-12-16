@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:56:13.192Z",
+  "updatedAt": "2026-12-16T17:24:08.742Z",
   "competition": "Κ17 LEAGUE 1",
   "source": "https://www.epsm.gr/table.asp?diorganosi=%CE%9A17%20LEAGUE%201",
   "legend": [],
@@ -426,6 +426,20 @@
     },
     {
       "position": 31,
+      "team": "ΑΝΑΓΕΝΝΗΣΗ ΕΠΑΝΟΜΗΣ",
+      "isOurTeam": false,
+      "points": 6,
+      "played": 8,
+      "won": 2,
+      "drawn": 0,
+      "lost": 6,
+      "gf": 13,
+      "ga": 39,
+      "gd": -26,
+      "markerColor": null
+    },
+    {
+      "position": 32,
       "team": "ΑΙΑΣ ΕΥΟΣΜΟΥ",
       "isOurTeam": false,
       "points": 4,
@@ -439,7 +453,7 @@
       "markerColor": null
     },
     {
-      "position": 32,
+      "position": 33,
       "team": "ΑΕΤΟΙ ΘΕΣΣΑΛΟΝΙΚΗΣ 2015",
       "isOurTeam": false,
       "points": 3,
@@ -453,35 +467,35 @@
       "markerColor": null
     },
     {
-      "position": 33,
+      "position": 34,
       "team": "ΜΑΡΑΘΩΝ ΚΑΛΑΜΑΡΙΑΣ",
       "isOurTeam": false,
       "points": 3,
-      "played": 8,
+      "played": 9,
       "won": 1,
       "drawn": 0,
-      "lost": 7,
+      "lost": 8,
       "gf": 5,
-      "ga": 33,
-      "gd": -28,
-      "markerColor": null
-    },
-    {
-      "position": 34,
-      "team": "ΑΝΑΓΕΝΝΗΣΗ ΕΠΑΝΟΜΗΣ",
-      "isOurTeam": false,
-      "points": 3,
-      "played": 7,
-      "won": 1,
-      "drawn": 0,
-      "lost": 6,
-      "gf": 10,
-      "ga": 39,
-      "gd": -29,
+      "ga": 36,
+      "gd": -31,
       "markerColor": null
     },
     {
       "position": 35,
+      "team": "ΑΕ ΡΕΤΖΙΚΙΟΥ",
+      "isOurTeam": false,
+      "points": 3,
+      "played": 9,
+      "won": 1,
+      "drawn": 0,
+      "lost": 8,
+      "gf": 8,
+      "ga": 45,
+      "gd": -37,
+      "markerColor": null
+    },
+    {
+      "position": 36,
       "team": "ΑΟ ΛΑΓΚΑΔΑ",
       "isOurTeam": false,
       "points": 1,
@@ -495,7 +509,7 @@
       "markerColor": null
     },
     {
-      "position": 36,
+      "position": 37,
       "team": "ΔΟΞΑ ΠΕΝΤΑΛΟΦΟΥ",
       "isOurTeam": false,
       "points": 1,
@@ -509,7 +523,7 @@
       "markerColor": null
     },
     {
-      "position": 37,
+      "position": 38,
       "team": "ΙΩΝΙΚΟΣ",
       "isOurTeam": false,
       "points": 0,
@@ -523,7 +537,7 @@
       "markerColor": null
     },
     {
-      "position": 38,
+      "position": 39,
       "team": "ΑΟΚ ΑΓ.ΑΘΑΝΑΣΙΟΥ",
       "isOurTeam": false,
       "points": 0,
@@ -537,7 +551,7 @@
       "markerColor": null
     },
     {
-      "position": 39,
+      "position": 40,
       "team": "ΕΘΝΙΚΟΣ ΛΑΓΥΝΩΝ",
       "isOurTeam": false,
       "points": 0,
@@ -551,31 +565,17 @@
       "markerColor": null
     },
     {
-      "position": 40,
-      "team": "ΑΕ ΡΕΤΖΙΚΙΟΥ",
-      "isOurTeam": false,
-      "points": 0,
-      "played": 8,
-      "won": 0,
-      "drawn": 0,
-      "lost": 8,
-      "gf": 5,
-      "ga": 45,
-      "gd": -40,
-      "markerColor": null
-    },
-    {
       "position": 41,
       "team": "ΜΠΑΜ ΑΝΑΤΟΛΙΚΑ",
       "isOurTeam": false,
       "points": -6,
-      "played": 8,
+      "played": 9,
       "won": 0,
       "drawn": 0,
-      "lost": 8,
+      "lost": 9,
       "gf": 7,
-      "ga": 36,
-      "gd": -29,
+      "ga": 39,
+      "gd": -32,
       "markerColor": null
     }
   ]
