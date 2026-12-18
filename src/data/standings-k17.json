@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:24:08.742Z",
+  "updatedAt": "2026-12-18T12:59:50.196Z",
   "competition": "Κ17 LEAGUE 1",
   "source": "https://www.epsm.gr/table.asp?diorganosi=%CE%9A17%20LEAGUE%201",
   "legend": [],
@@ -20,6 +20,20 @@
     },
     {
       "position": 2,
+      "team": "ΟΛΥΜΠΙΑΚΟΣ ΘΕΣΣΑΛΟΝΙΚΗΣ",
+      "isOurTeam": false,
+      "points": 22,
+      "played": 9,
+      "won": 7,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 45,
+      "ga": 14,
+      "gd": 31,
+      "markerColor": null
+    },
+    {
+      "position": 3,
       "team": "ΠΟΤ ΗΡΑΚΛΗΣ",
       "isOurTeam": false,
       "points": 21,
@@ -33,7 +47,7 @@
       "markerColor": null
     },
     {
-      "position": 3,
+      "position": 4,
       "team": "ΠΑΕ ΑΡΗΣ Κ16",
       "isOurTeam": false,
       "points": 21,
@@ -44,20 +58,6 @@
       "gf": 37,
       "ga": 2,
       "gd": 35,
-      "markerColor": null
-    },
-    {
-      "position": 4,
-      "team": "ΟΛΥΜΠΙΑΚΟΣ ΘΕΣΣΑΛΟΝΙΚΗΣ",
-      "isOurTeam": false,
-      "points": 21,
-      "played": 8,
-      "won": 7,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 44,
-      "ga": 13,
-      "gd": 31,
       "markerColor": null
     },
     {
@@ -244,6 +244,20 @@
     },
     {
       "position": 18,
+      "team": "ΠΟ ΜΑΛΑΚΟΠΗΣ ΠΥΛΑΙΑΣ",
+      "isOurTeam": false,
+      "points": 13,
+      "played": 9,
+      "won": 4,
+      "drawn": 1,
+      "lost": 4,
+      "gf": 23,
+      "ga": 17,
+      "gd": 6,
+      "markerColor": null
+    },
+    {
+      "position": 19,
       "team": "ΖΗΤΑ ΕΠΤΑ",
       "isOurTeam": false,
       "points": 13,
@@ -257,7 +271,7 @@
       "markerColor": null
     },
     {
-      "position": 19,
+      "position": 20,
       "team": "ΑΣ ΣΕ.ΛΕ.ΣΤΕ.",
       "isOurTeam": false,
       "points": 13,
@@ -268,20 +282,6 @@
       "gf": 17,
       "ga": 12,
       "gd": 5,
-      "markerColor": null
-    },
-    {
-      "position": 20,
-      "team": "ΠΟ ΜΑΛΑΚΟΠΗΣ ΠΥΛΑΙΑΣ",
-      "isOurTeam": false,
-      "points": 12,
-      "played": 8,
-      "won": 4,
-      "drawn": 0,
-      "lost": 4,
-      "gf": 22,
-      "ga": 16,
-      "gd": 6,
       "markerColor": null
     },
     {
