@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:56:12.575Z",
+  "updatedAt": "2026-12-19T19:56:56.997Z",
   "competition": "Α ΕΡΑΣΙΤΕΧΝΙΚΗ - 3ος ΟΜΙΛΟΣ",
   "source": "https://www.epsm.gr/table.asp?diorganosi=%CE%91%20%CE%95%CE%A1%CE%91%CE%A3%CE%99%CE%A4%CE%95%CE%A7%CE%9D%CE%99%CE%9A%CE%97%20-%203%CE%BF%CF%82%20%CE%9F%CE%9C%CE%99%CE%9B%CE%9F%CE%A3",
   "legend": [],
@@ -62,20 +62,34 @@
     },
     {
       "position": 5,
-      "team": "ΑΧΙΛΛΕΥΣ ΤΡΙΑΝΔΡΙΑΣ",
+      "team": "ΟΡΦΕΥΣ ΣΟΥΡΩΤΗΣ",
       "isOurTeam": false,
-      "points": 21,
-      "played": 11,
+      "points": 22,
+      "played": 13,
       "won": 7,
-      "drawn": 0,
-      "lost": 4,
-      "gf": 25,
-      "ga": 22,
-      "gd": 3,
+      "drawn": 1,
+      "lost": 5,
+      "gf": 27,
+      "ga": 17,
+      "gd": 10,
       "markerColor": null
     },
     {
       "position": 6,
+      "team": "ΑΧΙΛΛΕΥΣ ΤΡΙΑΝΔΡΙΑΣ",
+      "isOurTeam": false,
+      "points": 21,
+      "played": 12,
+      "won": 7,
+      "drawn": 0,
+      "lost": 5,
+      "gf": 29,
+      "ga": 27,
+      "gd": 2,
+      "markerColor": null
+    },
+    {
+      "position": 7,
       "team": "ΑΠΟΛΛΩΝ Κ.ΣΧΟΛΑΡΙΟΥ",
       "isOurTeam": false,
       "points": 21,
@@ -89,7 +103,7 @@
       "markerColor": null
     },
     {
-      "position": 7,
+      "position": 8,
       "team": "ΑΕ ΚΡΗΝΗΣ",
       "isOurTeam": false,
       "points": 19,
@@ -100,20 +114,6 @@
       "gf": 23,
       "ga": 19,
       "gd": 4,
-      "markerColor": null
-    },
-    {
-      "position": 8,
-      "team": "ΟΡΦΕΥΣ ΣΟΥΡΩΤΗΣ",
-      "isOurTeam": false,
-      "points": 19,
-      "played": 12,
-      "won": 6,
-      "drawn": 1,
-      "lost": 5,
-      "gf": 22,
-      "ga": 13,
-      "gd": 9,
       "markerColor": null
     },
     {

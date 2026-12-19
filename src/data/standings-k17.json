@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:30:18.499Z",
+  "updatedAt": "2026-12-19T19:56:57.749Z",
   "competition": "Κ17 LEAGUE 1",
   "source": "https://www.epsm.gr/table.asp?diorganosi=%CE%9A17%20LEAGUE%201",
   "legend": [],
@@ -20,6 +20,34 @@
     },
     {
       "position": 2,
+      "team": "ΠΟΤ ΗΡΑΚΛΗΣ",
+      "isOurTeam": false,
+      "points": 24,
+      "played": 9,
+      "won": 8,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 50,
+      "ga": 11,
+      "gd": 39,
+      "markerColor": null
+    },
+    {
+      "position": 3,
+      "team": "ΑΚΑΔ.ΠΟΔ.ΘΕΣΣΑΛΟΝΙΚΗΣ 2020",
+      "isOurTeam": false,
+      "points": 24,
+      "played": 8,
+      "won": 8,
+      "drawn": 0,
+      "lost": 0,
+      "gf": 35,
+      "ga": 6,
+      "gd": 29,
+      "markerColor": null
+    },
+    {
+      "position": 4,
       "team": "ΟΛΥΜΠΙΑΚΟΣ ΘΕΣΣΑΛΟΝΙΚΗΣ",
       "isOurTeam": false,
       "points": 22,
@@ -33,21 +61,7 @@
       "markerColor": null
     },
     {
-      "position": 3,
-      "team": "ΠΟΤ ΗΡΑΚΛΗΣ",
-      "isOurTeam": false,
-      "points": 21,
-      "played": 8,
-      "won": 7,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 46,
-      "ga": 9,
-      "gd": 37,
-      "markerColor": null
-    },
-    {
-      "position": 4,
+      "position": 5,
       "team": "ΠΑΕ ΑΡΗΣ Κ16",
       "isOurTeam": false,
       "points": 21,
@@ -58,20 +72,6 @@
       "gf": 37,
       "ga": 2,
       "gd": 35,
-      "markerColor": null
-    },
-    {
-      "position": 5,
-      "team": "ΑΚΑΔ.ΠΟΔ.ΘΕΣΣΑΛΟΝΙΚΗΣ 2020",
-      "isOurTeam": false,
-      "points": 21,
-      "played": 7,
-      "won": 7,
-      "drawn": 0,
-      "lost": 0,
-      "gf": 30,
-      "ga": 6,
-      "gd": 24,
       "markerColor": null
     },
     {
@@ -216,6 +216,20 @@
     },
     {
       "position": 16,
+      "team": "ΖΗΤΑ ΕΠΤΑ",
+      "isOurTeam": false,
+      "points": 16,
+      "played": 9,
+      "won": 5,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 27,
+      "ga": 14,
+      "gd": 13,
+      "markerColor": null
+    },
+    {
+      "position": 17,
       "team": "ΑΓΙΟΣ ΝΙΚΟΛΑΟΣ",
       "isOurTeam": false,
       "points": 16,
@@ -229,7 +243,7 @@
       "markerColor": null
     },
     {
-      "position": 17,
+      "position": 18,
       "team": "ΑΝΑΓΕΝΝΗΣΗ ΑΓ. ΙΩΑΝΝΗ",
       "isOurTeam": false,
       "points": 15,
@@ -243,7 +257,21 @@
       "markerColor": null
     },
     {
-      "position": 18,
+      "position": 19,
+      "team": "ΜΠΑΜ ΔΥΤΙΚΑ",
+      "isOurTeam": false,
+      "points": 14,
+      "played": 8,
+      "won": 4,
+      "drawn": 2,
+      "lost": 2,
+      "gf": 15,
+      "ga": 14,
+      "gd": 1,
+      "markerColor": null
+    },
+    {
+      "position": 20,
       "team": "ΠΟ ΜΑΛΑΚΟΠΗΣ ΠΥΛΑΙΑΣ",
       "isOurTeam": false,
       "points": 13,
@@ -257,21 +285,7 @@
       "markerColor": null
     },
     {
-      "position": 19,
-      "team": "ΖΗΤΑ ΕΠΤΑ",
-      "isOurTeam": false,
-      "points": 13,
-      "played": 8,
-      "won": 4,
-      "drawn": 1,
-      "lost": 3,
-      "gf": 20,
-      "ga": 14,
-      "gd": 6,
-      "markerColor": null
-    },
-    {
-      "position": 20,
+      "position": 21,
       "team": "ΑΣ ΣΕ.ΛΕ.ΣΤΕ.",
       "isOurTeam": false,
       "points": 13,
@@ -285,7 +299,7 @@
       "markerColor": null
     },
     {
-      "position": 21,
+      "position": 22,
       "team": "ΑΜΣ ΝΙΚΟΠΟΛΗ",
       "isOurTeam": false,
       "points": 13,
@@ -299,31 +313,17 @@
       "markerColor": null
     },
     {
-      "position": 22,
-      "team": "ΜΠΑΜ ΔΥΤΙΚΑ",
-      "isOurTeam": false,
-      "points": 11,
-      "played": 7,
-      "won": 3,
-      "drawn": 2,
-      "lost": 2,
-      "gf": 12,
-      "ga": 14,
-      "gd": -2,
-      "markerColor": null
-    },
-    {
       "position": 23,
       "team": "ΠΑΝΟΡΑΜΑ",
       "isOurTeam": false,
       "points": 10,
-      "played": 8,
+      "played": 9,
       "won": 3,
       "drawn": 1,
-      "lost": 4,
+      "lost": 5,
       "gf": 29,
-      "ga": 28,
-      "gd": 1,
+      "ga": 33,
+      "gd": -4,
       "markerColor": null
     },
     {
@@ -331,13 +331,13 @@
       "team": "ΑΧΙΛΛΕΥΣ ΤΡΙΑΝΔΡΙΑΣ",
       "isOurTeam": false,
       "points": 10,
-      "played": 8,
+      "played": 9,
       "won": 3,
       "drawn": 1,
-      "lost": 4,
-      "gf": 22,
-      "ga": 20,
-      "gd": 2,
+      "lost": 5,
+      "gf": 24,
+      "ga": 24,
+      "gd": 0,
       "markerColor": null
     },
     {
@@ -415,13 +415,13 @@
       "team": "ΠΑΟ ΚΟΥΦΑΛΙΩΝ",
       "isOurTeam": false,
       "points": 6,
-      "played": 7,
+      "played": 8,
       "won": 2,
       "drawn": 0,
-      "lost": 5,
+      "lost": 6,
       "gf": 7,
-      "ga": 21,
-      "gd": -14,
+      "ga": 24,
+      "gd": -17,
       "markerColor": null
     },
     {
@@ -471,13 +471,13 @@
       "team": "ΑΕΤΟΙ ΘΕΣΣΑΛΟΝΙΚΗΣ 2015",
       "isOurTeam": false,
       "points": 3,
-      "played": 8,
+      "played": 9,
       "won": 1,
       "drawn": 0,
-      "lost": 7,
+      "lost": 8,
       "gf": 17,
-      "ga": 36,
-      "gd": -19,
+      "ga": 43,
+      "gd": -26,
       "markerColor": null
     },
     {
