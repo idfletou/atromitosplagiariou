@@ -50,15 +50,12 @@ export const isNavHeading = (child: NavChild): child is NavHeading => "heading" 
 
 // Team sponsors shown in the footer strip. For each: a `name`, a `logo` image in
 // /public/sponsors/ (a transparent PNG or SVG reads best), and the sponsor's
-// `url`. Entries without a `logo` render a placeholder tile until you add one;
-// empty the array to hide the whole sponsors band.
+// `url`. Entries without a `logo` render a placeholder tile until you add one.
+// The whole sponsors band is hidden while this array is empty — add a sponsor
+// below to make it appear, e.g.
+//   { name: "Χορηγός ΑΕ", logo: "/sponsors/xorigos.png", url: "https://…" },
 export type Sponsor = { name: string; logo?: string; url?: string };
-export const sponsors: Sponsor[] = [
-  { name: "Ο χορηγός σας" },
-  { name: "Ο χορηγός σας" },
-  { name: "Ο χορηγός σας" },
-  { name: "Ο χορηγός σας" },
-];
+export const sponsors: Sponsor[] = [];
 
 // Home ground, used for the footer map.
 // `mapQuery` is what Google Maps searches for — a place name or exact "lat,lng".
