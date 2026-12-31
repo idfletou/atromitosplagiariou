@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:01:14.082Z",
+  "updatedAt": "2026-12-31T14:43:20.652Z",
   "competition": "Κ17 LEAGUE 1",
   "sources": [
     "https://www.epsm.gr/table_team.asp?diorganosi=%CE%9A17%20LEAGUE%201&team=%CE%91%CE%A4%CE%A1%CE%9F%CE%9C%CE%97%CE%A4%CE%9F%CE%A3%20%CE%A0%CE%9B%CE%91%CE%93%CE%99%CE%91%CE%A1%CE%99%CE%9F%CE%A5"
@@ -141,9 +141,9 @@
       "weAreHome": false,
       "opponent": "ΑΕ ΡΕΤΖΙΚΙΟΥ",
       "result": null,
-      "date": null,
-      "time": null,
-      "venue": null
+      "date": "16.01.2027",
+      "time": "12.30",
+      "venue": "ΑΓΙΟΥ ΠΑΥΛΟΥ"
     },
     {
       "matchday": 11,
@@ -411,8 +411,8 @@
     "weAreHome": false,
     "opponent": "ΑΕ ΡΕΤΖΙΚΙΟΥ",
     "result": null,
-    "date": null,
-    "time": null,
-    "venue": null
+    "date": "16.01.2027",
+    "time": "12.30",
+    "venue": "ΑΓΙΟΥ ΠΑΥΛΟΥ"
   }
 }
